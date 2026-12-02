@@ -1,0 +1,87 @@
+/* Componentes de la 7ma Expo Feria Mushuc Runa 2027. Solo usan variables de tokens.css. */
+.mr-star { fill: currentColor; flex: none; display: block; }
+
+/* Button */
+.mr-btn {
+  font-family: var(--font-sans); font-size: 16px; line-height: 20px; font-weight: 700;
+  letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-sm);
+  min-height: 48px; padding: var(--space-md) var(--space-lg);
+  border: 0; border-radius: var(--radius-full); color: var(--tinta);
+  box-shadow: var(--shadow-sm); cursor: pointer;
+}
+.mr-btn--primary { background: var(--naranja-vibrante); }
+.mr-btn--secondary { background: var(--turquesa-andino); }
+.mr-btn:hover { box-shadow: var(--shadow-md); }
+.mr-btn:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.mr-btn:disabled { opacity: 0.5; cursor: not-allowed; box-shadow: var(--shadow-none); }
+
+/* DateBlock */
+.mr-date {
+  display: inline-flex; flex-direction: column; align-items: flex-start; gap: var(--space-sm);
+  padding: var(--space-lg) var(--space-xl); border-radius: var(--radius-lg);
+  font-family: var(--font-display); font-weight: 700;
+}
+.mr-date--turquesa { background: var(--turquesa-andino); color: var(--crema-arena); }
+.mr-date--turquesa .mr-date__star, .mr-date--turquesa .mr-date__spark { color: var(--amarillo-calido); }
+.mr-date--morado { background: var(--morado-festivo); color: var(--crema-arena); }
+.mr-date--morado .mr-date__star, .mr-date--morado .mr-date__spark { color: var(--amarillo-calido); }
+.mr-date--crema { background: var(--crema-arena); color: var(--morado-festivo); }
+.mr-date--crema .mr-date__star, .mr-date--crema .mr-date__spark { color: var(--naranja-vibrante); }
+.mr-date__range { display: flex; align-items: center; gap: var(--space-md); font-size: 72px; line-height: 68px; white-space: nowrap; }
+.mr-date__slogan { display: flex; align-items: center; gap: var(--space-sm); font-size: 24px; line-height: 26px; text-transform: lowercase; }
+
+/* LocationBand */
+.mr-band {
+  display: flex; align-items: center; justify-content: center; gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg); border-radius: var(--radius-none);
+  background: var(--turquesa-andino); color: var(--crema-arena);
+  font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase; text-align: center;
+}
+.mr-band__star { color: var(--amarillo-calido); }
+
+/* SenseCard */
+.mr-sense {
+  display: flex; flex-direction: column; gap: var(--space-sm); width: 200px;
+  padding: var(--space-md); border-radius: var(--radius-md);
+  background: var(--crema-arena); color: var(--tinta); box-shadow: var(--shadow-md);
+}
+.mr-sense__num { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.08em; color: var(--morado-festivo); }
+.mr-sense__art {
+  display: flex; align-items: center; justify-content: center; height: 140px;
+  border-radius: var(--radius-md); background: var(--celeste-suave); overflow: hidden;
+}
+.mr-sense__img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.mr-sense__placeholder { color: var(--celeste-suave); }
+.mr-sense__name { margin: 0; font-family: var(--font-display); font-size: 32px; line-height: 34px; font-weight: 700; color: var(--tinta); }
+.mr-sense__tagline { margin: 0; font-family: var(--font-sans); font-size: 14px; line-height: 20px; color: var(--tinta); }
+
+/* EventCard */
+.mr-event {
+  display: flex; flex-direction: column; width: 280px; overflow: hidden;
+  border-radius: var(--radius-md); background: var(--crema-arena); color: var(--tinta); box-shadow: var(--shadow-md);
+}
+.mr-event__media { display: flex; align-items: center; justify-content: center; height: 150px; background: var(--celeste-suave); color: var(--turquesa-andino); }
+.mr-event__img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mr-event__body { display: flex; flex-direction: column; gap: var(--space-sm); padding: var(--space-md); }
+.mr-event__kicker { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--morado-festivo); }
+.mr-event__title { margin: 0; font-family: var(--font-display); font-size: 32px; line-height: 34px; font-weight: 700; color: var(--tinta); }
+.mr-event__subtitle { margin: 0; font-family: var(--font-sans); font-size: 16px; line-height: 24px; color: var(--tinta); }
+.mr-event__meta { margin: 0; padding: 0; list-style: none; font-family: var(--font-sans); font-size: 14px; line-height: 20px; color: var(--tinta); }
+.mr-event__foot { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xs); }
+.mr-event__price { font-family: var(--font-sans); font-size: 18px; line-height: 24px; font-weight: 700; color: var(--tinta); }
+.mr-pill {
+  display: inline-block; padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-sm);
+  font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+}
+.mr-pill--arena { background: var(--morado-festivo); color: var(--crema-arena); }
+.mr-pill--general { background: var(--amarillo-calido); color: var(--tinta); }
+
+/* SponsorStrip */
+.mr-sponsors { background: var(--crema-arena); color: var(--tinta); padding: var(--space-lg) var(--space-xl); }
+.mr-sponsors__title { margin: 0 0 var(--space-md); font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--morado-festivo); }
+.mr-sponsors__list { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-lg); margin: 0; padding: 0; list-style: none; }
+.mr-sponsors__item { display: flex; align-items: center; justify-content: center; height: 56px; min-width: 120px; }
+.mr-sponsors__logo { max-height: 56px; max-width: 160px; display: block; }
+.mr-sponsors__item--empty { padding: 0 var(--space-md); border: 2px solid var(--morado-festivo); border-radius: var(--radius-sm); font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 700; color: var(--morado-festivo); }

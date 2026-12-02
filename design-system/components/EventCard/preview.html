@@ -1,0 +1,10 @@
+<!-- @dsCard group="Tarjetas" height=520 subtitle="Artista, evento y localidad (Arena, General)" -->
+<div id="root" style="padding:24px;background:var(--turquesa-andino);"></div>
+<script>
+var h=React.createElement,M=window.MushucRuna;
+var row=function(c,children){return h('div',{style:{display:'flex',flexWrap:'wrap',gap:'24px',alignItems:'flex-start'}},children);};
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{display:'flex',flexWrap:'wrap',gap:'24px'}},
+  h(M.EventCard,{kind:'artista',title:'Nombre del artista',subtitle:'Megaescenario · Carnaval Fest',meta:['Sáb 06 FEB','21:00'],locality:'Arena',price:'$00,00'},h(M.Button,{variant:'primary'},'Entradas')),
+  h(M.EventCard,{kind:'evento',title:'Nombre del evento',subtitle:'Plaza del Sol · Carnavales Mushuc Runa',meta:['Dom 07 FEB','16:00'],locality:'General',price:'$00,00'}),
+  h(M.EventCard,{kind:'localidad',title:'Arena',subtitle:'Frente al Megaescenario',locality:'Arena',price:'$00,00'})));
+</script>

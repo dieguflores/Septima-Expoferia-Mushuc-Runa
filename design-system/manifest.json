@@ -1,0 +1,120 @@
+{
+  "manifestVersion": 3,
+  "name": "7ma Expo Feria Mushuc Runa 2027",
+  "namespace": "MushucRuna",
+  "files": [
+    "components/Button/README.md",
+    "components/DateBlock/README.md",
+    "components/EventCard/README.md",
+    "components/LocationBand/README.md",
+    "components/LogoSet/README.md",
+    "components/SenseCard/README.md",
+    "components/SponsorStrip/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "fonts/D-DIN-Bold.otf",
+    "fonts/D-DIN-Bold.ttf",
+    "fonts/D-DIN-Italic.otf",
+    "fonts/D-DIN-Italic.ttf",
+    "fonts/D-DIN.otf",
+    "fonts/D-DIN.ttf",
+    "fonts/D-DINCondensed-Bold.otf",
+    "fonts/D-DINCondensed-Bold.ttf",
+    "fonts/D-DINCondensed.otf",
+    "fonts/D-DINCondensed.ttf",
+    "fonts/D-DINExp-Bold.otf",
+    "fonts/D-DINExp-Bold.ttf",
+    "fonts/D-DINExp-Italic.otf",
+    "fonts/D-DINExp-Italic.ttf",
+    "fonts/D-DINExp.otf",
+    "fonts/D-DINExp.ttf",
+    "fonts/HILMAR-BOLD.OTF",
+    "fonts/HORE.OTF",
+    "tokens.css"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18",
+      "global": "React"
+    },
+    {
+      "name": "react-dom",
+      "version": "18",
+      "global": "ReactDOM"
+    }
+  ],
+  "components": [
+    {
+      "name": "Button",
+      "group": "Acciones",
+      "summary": "Botones de llamada a la acción de la feria: el primario (naranja-vibrante) para la acción que más importa de la pantalla, el secundario (turquesa-andino) para…"
+    },
+    {
+      "name": "DateBlock",
+      "group": "Marca",
+      "summary": "Bloque de fecha de la feria: «05 ✦ AL 09 FEB» en Hilmar, con la estrella andina de 8 puntas como separador, y debajo el slogan «emoción garantizada» precedido…"
+    },
+    {
+      "name": "LocationBand",
+      "group": "Marca",
+      "summary": "Cintillo inferior de ubicación: franja turquesa-andino de borde a borde, texto crema-arena en mayúsculas y una estrella amarillo-calido a cada lado."
+    },
+    {
+      "name": "SenseCard",
+      "group": "Sentidos",
+      "summary": "Tarjeta de uno de los siete sentidos de la feria («Siete razones para volver»): número, ícono, nombre en Hilmar y frase corta."
+    },
+    {
+      "name": "EventCard",
+      "group": "Tarjetas",
+      "summary": "Tarjeta para un artista, un evento o una localidad de la feria: medio visual, tipo, título en Hilmar, subtítulo, líneas de metadatos, etiqueta de localidad y p…"
+    },
+    {
+      "name": "SponsorStrip",
+      "group": "Tarjetas",
+      "summary": "Franja de auspiciantes sobre crema-arena: etiqueta «AUSPICIANTES» en morado-festivo y una fila de logotipos."
+    },
+    {
+      "name": "LogoSet",
+      "group": "Marca",
+      "summary": "Variantes del logotipo de la marca paraguas y los logotipos de sus dos submarcas, cada uno sobre el fondo en que se usa.",
+      "page": true
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Other",
+      "files": [
+        {
+          "path": "assets/aplicacionaciones 1.svg",
+          "id": "e1ab5152bc88a08bf2d4a505783da0ab"
+        },
+        {
+          "path": "assets/texturas.svg",
+          "id": "5dd0436b1fb290ce5dc31b953424a7be"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/aplicacionaciones 1.svg": {
+        "store": "blob",
+        "id": "e1ab5152bc88a08bf2d4a505783da0ab",
+        "sha256": "477bb7fd8f514a0140c9681c7178b983723d865f2218bbfc875ec2e0a3d70348",
+        "bytes": 21234,
+        "type": "image/svg+xml"
+      },
+      "assets/texturas.svg": {
+        "store": "blob",
+        "id": "5dd0436b1fb290ce5dc31b953424a7be",
+        "sha256": "99668f8c80e55242c731b6355ef1d320a25c918d8aceec64ffb7f364b94a4ad7",
+        "bytes": 6864,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 28098
+  }
+}

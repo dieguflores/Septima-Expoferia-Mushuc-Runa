@@ -1,0 +1,8 @@
+<!-- @dsCard group="Sentidos" height=440 subtitle="Los 7 sentidos, vinculados a los SVG de Recursos" -->
+<div id="root" style="padding:24px;background:var(--turquesa-andino);"></div>
+<script>
+var h=React.createElement,M=window.MushucRuna;
+var row=function(c,children){return h('div',{style:{display:'flex',flexWrap:'wrap',gap:'24px',alignItems:'flex-start'}},children);};
+ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{display:'flex',flexWrap:'wrap',gap:'24px'}},
+  M.SENSES.map(function(s){return h(M.SenseCard,{key:s.key,sense:s.key});})));
+</script>

@@ -1,0 +1,181 @@
+/* 7ma Expo Feria Mushuc Runa 2027 — generated from tokens.json */
+:root, [data-theme="light"] {
+  --turquesa-andino: #2b9498; /* 60 % dominante. Fondo principal de la marca: bloque de fecha, cintillo de ubicación, botón secundario, patroneado ondulado e identidad de Carnavales y Carnaval Fest. Texto sobre turquesa: `tinta` (4.9:1). El par oficial crema sobre turquesa mide solo 2.9:1: no llega ni a 3:1; úsalo solo en texto bold de 19px o más, en mayúsculas, nunca para datos críticos. */
+  --celeste-suave: #85ced1; /* 60 % dominante. Atmósfera fresca: fondos secundarios, degradados suaves y medios de tarjeta. Texto sobre celeste: `tinta` (10.0:1) o `morado-festivo` (4.9:1). */
+  --crema-arena: #f0e6d0; /* 30 % secundario. Fondo claro de descanso visual: tarjetas, franja de auspiciantes y relleno de logotipos sobre oscuro. Texto sobre crema: `tinta` (14.4:1) o `morado-festivo` (7.1:1). Texto crema sobre `morado-festivo` (7.1:1) o `terracota` (6.4:1). */
+  --amarillo-calido: #ffcf6d; /* 30 % secundario. Iluminación, estrellas andinas y acentos de calidez. Sobre `morado-festivo` (6.0:1) o `terracota` (5.5:1) sirve como texto; sobre turquesa (2.5:1) solo como adorno. Fondo con texto `tinta` (12.2:1). */
+  --morado-festivo: #46457a; /* 10 % acento. Etiquetas MEGAESCENARIO, localidad Arena, estrellas divisorias y contraste nocturno. Texto sobre crema 7.1:1, sobre celeste 4.9:1, sobre blanco 8.8:1. Texto crema o amarillo encima: 7.1:1 y 6.0:1. */
+  --rojo-intenso: #ff0000; /* 10 % acento. Destacados de alto impacto, patrones de textura cálida e íconos de sabor y emoción. No lo uses como fondo de texto: `tinta` sobre rojo mide 4.5:1. */
+  --naranja-vibrante: #ff6300; /* 10 % acento. Llamadas a la acción (botón primario), energía y la montaña de Carnavales. Texto sobre naranja: `tinta` (6.0:1); crema (2.4:1) y blanco (3.0:1) no pasan. */
+  --terracota: #99260f; /* Institucional de la marca paraguas. Exclusivo del sello dentado de la 7ma Expo Feria Mushuc Runa y de los encabezados curvos sobre fotografía. No lo uses como color de interfaz. Texto crema encima: 6.4:1; amarillo: 5.5:1. */
+  --tinta: #14181c; /* Neutro de texto, tomado del color de las sombras (rgb 20 24 28). Texto principal sobre `crema-arena`, `celeste-suave`, `amarillo-calido`, `naranja-vibrante` y `turquesa-andino` (4.9:1). No es de la paleta 60/30/10: no lo uses como fondo de bloque. */
+  --blanco: #ffffff; /* Fondo de los íconos de los sentidos: sus SVG traen un fondo blanco propio, así que el recuadro que los aloja es blanco. No es de la paleta 60/30/10. */
+  --shadow-none: none; /* Superficies planas: bloques de color, cintillos y texturas. */
+  --shadow-sm: 0 2px 6px rgba(20,24,28,0.14); /* Elementos en reposo: botones y chips. */
+  --shadow-md: 0 8px 20px rgba(20,24,28,0.22); /* Tarjetas y botones en hover. */
+  --shadow-lg: 0 16px 36px rgba(20,24,28,0.32); /* Modales y piezas sobre fotografía o escenario. */
+}
+:root {
+  --space-xs: 4px; /* Separación mínima: entre estrellas divisorias, íconos y detalles dentro de etiquetas. */
+  --space-sm: 8px; /* Entre líneas o elementos cercanos de un mismo bloque (fecha, slogan, metadatos). */
+  --space-md: 16px; /* Padding estándar de tarjetas, cintillos y separación entre elementos relacionados. */
+  --space-lg: 24px; /* Separación entre secciones, tarjetas y grupos de auspiciantes. */
+  --space-xl: 40px; /* Márgenes amplios alrededor del logotipo y de los bloques principales de campaña. */
+  --radius-none: 0px; /* Banners de borde a borde y el cintillo de ubicación inferior. */
+  --radius-sm: 8px; /* Etiquetas de localidad (Arena, General) y contenedores pequeños de datos. */
+  --radius-md: 16px; /* Tarjetas de artista, evento y sentido; recuadros de ícono. */
+  --radius-lg: 24px; /* Contenedores destacados, bloque de fecha y módulos festivos. */
+  --radius-full: 9999px; /* Botones (primario y secundario), píldoras y sellos circulares. */
+  --font-display: "HILMAR", "D DINCondensed", system-ui, sans-serif;
+  --font-sans: "D DIN", system-ui, sans-serif;
+  --text-display-xl: 700 72px/68px var(--font-display); /* Fecha 05 AL 09 FEB y nombre de la feria en piezas principales. Interlineado compacto. */
+  --text-display-lg: 700 48px/46px var(--font-display); /* Títulos de sección y nombres de evento grandes. */
+  --text-display-md: 700 32px/34px var(--font-display); /* Nombre de artista, sentido y slogan en tarjetas. */
+  --text-display-sm: 700 24px/26px var(--font-display); /* Slogan «emoción garantizada» y títulos de módulo. */
+  --text-body: 400 16px/24px var(--font-sans); /* Cuerpo de texto, descripciones y listados. */
+  --text-body-sm: 400 14px/20px var(--font-sans); /* Notas, horarios secundarios y pies de tarjeta. */
+  --text-data: 700 18px/24px var(--font-sans); /* Datos operativos: hora, precio, localidad, web oficial. */
+  --text-label: 700 12px/16px var(--font-sans); /* Etiquetas en mayúsculas: ARTISTA, MEGAESCENARIO, AUSPICIANTES. */
+  --text-button: 700 16px/20px var(--font-sans); /* Texto de botones, en mayúsculas. */
+  --text-band: 700 14px/20px var(--font-sans); /* Cintillo de ubicación, en mayúsculas. */
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 68px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 46px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.display-md {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 34px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.display-sm {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 26px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-sm {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.data {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.button {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.band {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+@font-face {
+  font-family: "HILMAR";
+  src: url("fonts/HILMAR-BOLD.OTF") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "HORE";
+  src: url("fonts/HORE.OTF") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "D DIN";
+  src: url("fonts/D-DIN.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "D DIN";
+  src: url("fonts/D-DIN-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "D DIN";
+  src: url("fonts/D-DIN-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "D DINCondensed";
+  src: url("fonts/D-DINCondensed.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "D DINCondensed";
+  src: url("fonts/D-DINCondensed-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "D DINExp";
+  src: url("fonts/D-DINExp.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "D DINExp";
+  src: url("fonts/D-DINExp-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "D DINExp";
+  src: url("fonts/D-DINExp-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

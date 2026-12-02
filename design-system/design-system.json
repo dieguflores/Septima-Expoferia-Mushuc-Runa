@@ -1,0 +1,150 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Other": {
+      "files": {},
+      "name": "Other",
+      "order": []
+    }
+  },
+  "blobs": {
+    "assets/vista.svg": {
+      "blob": "e0a4cd55ef5aeb552e7ee70bb032ead6",
+      "name": "assets/vista.svg",
+      "sha256": "0eea296eebcfc46242adf264c7191c1bab716b43e770df070207756408ed0e3d",
+      "size": 1782,
+      "type": "image/svg+xml"
+    },
+    "assets/gusto.svg": {
+      "blob": "0edb69190ab87d28b0c7ea02b414cc3c",
+      "name": "assets/gusto.svg",
+      "sha256": "528216c2d20f06a51c4b106ad0ac7dcc3b41f89660dd333e4108a64f570eb564",
+      "size": 1572,
+      "type": "image/svg+xml"
+    },
+    "assets/oido.svg": {
+      "blob": "07e2c95708b37612694917f2094b370f",
+      "name": "assets/oido.svg",
+      "sha256": "a5152a85372d963e25269f5fd35c415ba11ea4b043a005f3ecea233fff1f36bb",
+      "size": 1298,
+      "type": "image/svg+xml"
+    },
+    "assets/tacto.svg": {
+      "blob": "32b28370e988f400dd5c4c8c739450bb",
+      "name": "assets/tacto.svg",
+      "sha256": "df2355de27602ecb344a0937e45cded13fce0d68feb97376b911146de3cbfa33",
+      "size": 1272,
+      "type": "image/svg+xml"
+    },
+    "assets/olfato.svg": {
+      "blob": "a7d5ecb02f6345dfbeb3edfbe09e305a",
+      "name": "assets/olfato.svg",
+      "sha256": "357956c1ac3f9252c5e02587ca815dfb95c8c4976ee3cca0fec364938ba60781",
+      "size": 1864,
+      "type": "image/svg+xml"
+    },
+    "assets/logo-amarillo.svg": {
+      "blob": "745cb5c5008a2290a3a3faaaa1012691",
+      "name": "assets/logo-amarillo.svg",
+      "sha256": "af5e324d686304a0c1b906d1ecc91fe48776e9dcc66742da65a44aacd6408ce6",
+      "size": 21802,
+      "type": "image/svg+xml"
+    },
+    "assets/logo-aqua-splash.svg": {
+      "blob": "0c874753838d77df447dfa81bedceceb",
+      "name": "assets/logo-aqua-splash.svg",
+      "sha256": "c15b3149190b359a253ac146b92ce802c5a4ddfaa5d6110c94a21b3bcf859af4",
+      "size": 15667,
+      "type": "image/svg+xml"
+    },
+    "assets/logo-crema.svg": {
+      "blob": "340f541abb6a210e8538f196ef3dc022",
+      "name": "assets/logo-crema.svg",
+      "sha256": "eaa48225f093e7b5c8e5781015ecae1d10bcc2ccd92fb1086761da2ce108c49c",
+      "size": 21803,
+      "type": "image/svg+xml"
+    },
+    "assets/logo-terracota.svg": {
+      "blob": "bd92ac9189d7d8750a3f341b5b4da07a",
+      "name": "assets/logo-terracota.svg",
+      "sha256": "b4392728a148de8c0c49b57851bd271e890f8b750126ef4cd1282d4e9f0a513e",
+      "size": 27430,
+      "type": "image/svg+xml"
+    },
+    "assets/logo-turquesa-andino.svg": {
+      "blob": "2ecd169d73e3800825e6b38a6e337fd6",
+      "name": "assets/logo-turquesa-andino.svg",
+      "sha256": "f5736823381971fda9ada0667c220ec5cc4368b9d6bbd4edc3129659ea714b6a",
+      "size": 21799,
+      "type": "image/svg+xml"
+    },
+    "assets/claim.svg": {
+      "blob": "bac54b944a8b714d93cf70a920e2f136",
+      "name": "assets/claim.svg",
+      "sha256": "137507b234b94b32f5d76354c01b5d86d16a961b13e7908cc2cdbf72ba89be5a",
+      "size": 17280,
+      "type": "image/svg+xml"
+    },
+    "assets/fechas.svg": {
+      "blob": "0bb844031238032bdc8221cb1d10223c",
+      "name": "assets/fechas.svg",
+      "sha256": "7342e8690a5eb79937c22e47d0f9ff0795947a09273561d667d23cee66a60238",
+      "size": 6592,
+      "type": "image/svg+xml"
+    },
+    "assets/logo-septima.svg": {
+      "blob": "96de8e3386936a4a5e8dfec327d46dde",
+      "name": "assets/logo-septima.svg",
+      "sha256": "95fe719a369852a1b4f28f203f504c411e2a2e6bbc780dfcfc734bcea3ced7d5",
+      "size": 21807,
+      "type": "image/svg+xml"
+    },
+    "assets/aplicacionaciones~201.svg": {
+      "blob": "e1ab5152bc88a08bf2d4a505783da0ab",
+      "name": "assets/aplicacionaciones 1.svg",
+      "sha256": "477bb7fd8f514a0140c9681c7178b983723d865f2218bbfc875ec2e0a3d70348",
+      "size": 21234,
+      "type": "image/svg+xml"
+    },
+    "assets/texturas.svg": {
+      "blob": "5dd0436b1fb290ce5dc31b953424a7be",
+      "name": "assets/texturas.svg",
+      "sha256": "99668f8c80e55242c731b6355ef1d320a25c918d8aceec64ffb7f364b94a4ad7",
+      "size": 6864,
+      "type": "image/svg+xml"
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-02T15:37:01.569Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "groups": [
+    "Other"
+  ],
+  "lastChange": {
+    "at": "2026-12-02T17:18:00Z",
+    "by": "Diegu",
+    "note": "Actualiza 5 íconos y 5 logos con los SVG v1; agrega claim, fechas y logo séptima",
+    "via": "chat"
+  },
+  "layout": "files",
+  "libraries": [
+    {
+      "global": "React",
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "global": "ReactDOM",
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "namespace": "MushucRuna",
+  "sections": {},
+  "title": "7ma Expo Feria Mushuc Runa 2027"
+}
