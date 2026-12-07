@@ -54,7 +54,7 @@
     {
       "name": "DateBlock",
       "group": "Marca",
-      "summary": "Bloque de fecha de la feria: «05 ✦ AL 09 FEB» en Hilmar, con la estrella andina de 8 puntas como separador, y debajo el slogan «emoción garantizada» precedido…"
+      "summary": "Bloque de fecha de la feria: «05 ✦ AL 09 FEB» en Hilmar, con la estrella andina de 8 puntas como separador, y debajo el claim «Aquí, las emociones se sienten» precedido…"
     },
     {
       "name": "LocationBand",
@@ -88,23 +88,162 @@
       "name": "Other",
       "files": [
         {
+          "path": "assets/CLAIM - SLOGAN DE LA FERIA.svg",
+          "id": "bdd519fbdf196a6ea5a6cc2f8b685e95"
+        },
+        {
           "path": "assets/aplicacionaciones 1.svg",
           "id": "e1ab5152bc88a08bf2d4a505783da0ab"
         },
         {
+          "path": "assets/fechas.svg",
+          "id": "0bb844031238032bdc8221cb1d10223c"
+        },
+        {
+          "path": "assets/gusto.svg",
+          "id": "0edb69190ab87d28b0c7ea02b414cc3c"
+        },
+        {
+          "path": "assets/logo-amarillo.svg",
+          "id": "745cb5c5008a2290a3a3faaaa1012691"
+        },
+        {
+          "path": "assets/logo-aqua-splash.svg",
+          "id": "0c874753838d77df447dfa81bedceceb"
+        },
+        {
+          "path": "assets/logo-crema.svg",
+          "id": "340f541abb6a210e8538f196ef3dc022"
+        },
+        {
+          "path": "assets/logo-septima.svg",
+          "id": "96de8e3386936a4a5e8dfec327d46dde"
+        },
+        {
+          "path": "assets/logo-terracota.svg",
+          "id": "bd92ac9189d7d8750a3f341b5b4da07a"
+        },
+        {
+          "path": "assets/logo-turquesa-andino.svg",
+          "id": "2ecd169d73e3800825e6b38a6e337fd6"
+        },
+        {
+          "path": "assets/oido.svg",
+          "id": "07e2c95708b37612694917f2094b370f"
+        },
+        {
+          "path": "assets/olfato.svg",
+          "id": "a7d5ecb02f6345dfbeb3edfbe09e305a"
+        },
+        {
+          "path": "assets/tacto.svg",
+          "id": "32b28370e988f400dd5c4c8c739450bb"
+        },
+        {
           "path": "assets/texturas.svg",
           "id": "5dd0436b1fb290ce5dc31b953424a7be"
+        },
+        {
+          "path": "assets/vista.svg",
+          "id": "e0a4cd55ef5aeb552e7ee70bb032ead6"
         }
       ]
     }
   ],
   "storage": {
     "files": {
+      "assets/CLAIM - SLOGAN DE LA FERIA.svg": {
+        "store": "blob",
+        "id": "bdd519fbdf196a6ea5a6cc2f8b685e95",
+        "sha256": "cabf1147e030f1749407bf4db81003875aabbdcc9dbfc9b2cfd8d68cb2ff760f",
+        "bytes": 3438,
+        "type": "image/svg+xml",
+        "name": "CLAIM - SLOGAN DE LA FERIA.svg",
+        "addedAt": "2026-12-07T14:34:54.094Z",
+        "via": "page"
+      },
       "assets/aplicacionaciones 1.svg": {
         "store": "blob",
         "id": "e1ab5152bc88a08bf2d4a505783da0ab",
         "sha256": "477bb7fd8f514a0140c9681c7178b983723d865f2218bbfc875ec2e0a3d70348",
         "bytes": 21234,
+        "type": "image/svg+xml"
+      },
+      "assets/fechas.svg": {
+        "store": "blob",
+        "id": "0bb844031238032bdc8221cb1d10223c",
+        "sha256": "7342e8690a5eb79937c22e47d0f9ff0795947a09273561d667d23cee66a60238",
+        "bytes": 6592,
+        "type": "image/svg+xml"
+      },
+      "assets/gusto.svg": {
+        "store": "blob",
+        "id": "0edb69190ab87d28b0c7ea02b414cc3c",
+        "sha256": "528216c2d20f06a51c4b106ad0ac7dcc3b41f89660dd333e4108a64f570eb564",
+        "bytes": 1572,
+        "type": "image/svg+xml"
+      },
+      "assets/logo-amarillo.svg": {
+        "store": "blob",
+        "id": "745cb5c5008a2290a3a3faaaa1012691",
+        "sha256": "af5e324d686304a0c1b906d1ecc91fe48776e9dcc66742da65a44aacd6408ce6",
+        "bytes": 21802,
+        "type": "image/svg+xml"
+      },
+      "assets/logo-aqua-splash.svg": {
+        "store": "blob",
+        "id": "0c874753838d77df447dfa81bedceceb",
+        "sha256": "c15b3149190b359a253ac146b92ce802c5a4ddfaa5d6110c94a21b3bcf859af4",
+        "bytes": 15667,
+        "type": "image/svg+xml"
+      },
+      "assets/logo-crema.svg": {
+        "store": "blob",
+        "id": "340f541abb6a210e8538f196ef3dc022",
+        "sha256": "eaa48225f093e7b5c8e5781015ecae1d10bcc2ccd92fb1086761da2ce108c49c",
+        "bytes": 21803,
+        "type": "image/svg+xml"
+      },
+      "assets/logo-septima.svg": {
+        "store": "blob",
+        "id": "96de8e3386936a4a5e8dfec327d46dde",
+        "sha256": "95fe719a369852a1b4f28f203f504c411e2a2e6bbc780dfcfc734bcea3ced7d5",
+        "bytes": 21807,
+        "type": "image/svg+xml"
+      },
+      "assets/logo-terracota.svg": {
+        "store": "blob",
+        "id": "bd92ac9189d7d8750a3f341b5b4da07a",
+        "sha256": "b4392728a148de8c0c49b57851bd271e890f8b750126ef4cd1282d4e9f0a513e",
+        "bytes": 27430,
+        "type": "image/svg+xml"
+      },
+      "assets/logo-turquesa-andino.svg": {
+        "store": "blob",
+        "id": "2ecd169d73e3800825e6b38a6e337fd6",
+        "sha256": "f5736823381971fda9ada0667c220ec5cc4368b9d6bbd4edc3129659ea714b6a",
+        "bytes": 21799,
+        "type": "image/svg+xml"
+      },
+      "assets/oido.svg": {
+        "store": "blob",
+        "id": "07e2c95708b37612694917f2094b370f",
+        "sha256": "a5152a85372d963e25269f5fd35c415ba11ea4b043a005f3ecea233fff1f36bb",
+        "bytes": 1298,
+        "type": "image/svg+xml"
+      },
+      "assets/olfato.svg": {
+        "store": "blob",
+        "id": "a7d5ecb02f6345dfbeb3edfbe09e305a",
+        "sha256": "357956c1ac3f9252c5e02587ca815dfb95c8c4976ee3cca0fec364938ba60781",
+        "bytes": 1864,
+        "type": "image/svg+xml"
+      },
+      "assets/tacto.svg": {
+        "store": "blob",
+        "id": "32b28370e988f400dd5c4c8c739450bb",
+        "sha256": "df2355de27602ecb344a0937e45cded13fce0d68feb97376b911146de3cbfa33",
+        "bytes": 1272,
         "type": "image/svg+xml"
       },
       "assets/texturas.svg": {
@@ -113,8 +252,15 @@
         "sha256": "99668f8c80e55242c731b6355ef1d320a25c918d8aceec64ffb7f364b94a4ad7",
         "bytes": 6864,
         "type": "image/svg+xml"
+      },
+      "assets/vista.svg": {
+        "store": "blob",
+        "id": "e0a4cd55ef5aeb552e7ee70bb032ead6",
+        "sha256": "0eea296eebcfc46242adf264c7191c1bab716b43e770df070207756408ed0e3d",
+        "bytes": 1782,
+        "type": "image/svg+xml"
       }
     },
-    "blobBytesUsed": 28098
+    "blobBytesUsed": 176224
   }
 }

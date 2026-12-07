@@ -8,11 +8,32 @@
     }
   },
   "blobs": {
-    "assets/vista.svg": {
-      "blob": "e0a4cd55ef5aeb552e7ee70bb032ead6",
-      "name": "assets/vista.svg",
-      "sha256": "0eea296eebcfc46242adf264c7191c1bab716b43e770df070207756408ed0e3d",
-      "size": 1782,
+    "assets/claim.svg": {
+      "blob": "406f4b5d67a5db97c0d75faf336f9406",
+      "name": "assets/claim.svg",
+      "sha256": "7e55e7db37a0e39b0f6da85b5e7c6d9a38299f585a51d9c107e8e85903810126",
+      "size": 27438,
+      "type": "image/svg+xml"
+    },
+    "assets/CLAIM~20-~20SLOGAN~20DE~20LA~20FERIA.svg": {
+      "blob": "bdd519fbdf196a6ea5a6cc2f8b685e95",
+      "name": "assets/CLAIM - SLOGAN DE LA FERIA.svg",
+      "sha256": "cabf1147e030f1749407bf4db81003875aabbdcc9dbfc9b2cfd8d68cb2ff760f",
+      "size": 3438,
+      "type": "image/svg+xml"
+    },
+    "assets/aplicacionaciones~201.svg": {
+      "blob": "e1ab5152bc88a08bf2d4a505783da0ab",
+      "name": "assets/aplicacionaciones 1.svg",
+      "sha256": "477bb7fd8f514a0140c9681c7178b983723d865f2218bbfc875ec2e0a3d70348",
+      "size": 21234,
+      "type": "image/svg+xml"
+    },
+    "assets/fechas.svg": {
+      "blob": "0bb844031238032bdc8221cb1d10223c",
+      "name": "assets/fechas.svg",
+      "sha256": "7342e8690a5eb79937c22e47d0f9ff0795947a09273561d667d23cee66a60238",
+      "size": 6592,
       "type": "image/svg+xml"
     },
     "assets/gusto.svg": {
@@ -20,27 +41,6 @@
       "name": "assets/gusto.svg",
       "sha256": "528216c2d20f06a51c4b106ad0ac7dcc3b41f89660dd333e4108a64f570eb564",
       "size": 1572,
-      "type": "image/svg+xml"
-    },
-    "assets/oido.svg": {
-      "blob": "07e2c95708b37612694917f2094b370f",
-      "name": "assets/oido.svg",
-      "sha256": "a5152a85372d963e25269f5fd35c415ba11ea4b043a005f3ecea233fff1f36bb",
-      "size": 1298,
-      "type": "image/svg+xml"
-    },
-    "assets/tacto.svg": {
-      "blob": "32b28370e988f400dd5c4c8c739450bb",
-      "name": "assets/tacto.svg",
-      "sha256": "df2355de27602ecb344a0937e45cded13fce0d68feb97376b911146de3cbfa33",
-      "size": 1272,
-      "type": "image/svg+xml"
-    },
-    "assets/olfato.svg": {
-      "blob": "a7d5ecb02f6345dfbeb3edfbe09e305a",
-      "name": "assets/olfato.svg",
-      "sha256": "357956c1ac3f9252c5e02587ca815dfb95c8c4976ee3cca0fec364938ba60781",
-      "size": 1864,
       "type": "image/svg+xml"
     },
     "assets/logo-amarillo.svg": {
@@ -64,6 +64,13 @@
       "size": 21803,
       "type": "image/svg+xml"
     },
+    "assets/logo-septima.svg": {
+      "blob": "96de8e3386936a4a5e8dfec327d46dde",
+      "name": "assets/logo-septima.svg",
+      "sha256": "95fe719a369852a1b4f28f203f504c411e2a2e6bbc780dfcfc734bcea3ced7d5",
+      "size": 21807,
+      "type": "image/svg+xml"
+    },
     "assets/logo-terracota.svg": {
       "blob": "bd92ac9189d7d8750a3f341b5b4da07a",
       "name": "assets/logo-terracota.svg",
@@ -78,32 +85,25 @@
       "size": 21799,
       "type": "image/svg+xml"
     },
-    "assets/claim.svg": {
-      "blob": "bac54b944a8b714d93cf70a920e2f136",
-      "name": "assets/claim.svg",
-      "sha256": "137507b234b94b32f5d76354c01b5d86d16a961b13e7908cc2cdbf72ba89be5a",
-      "size": 17280,
+    "assets/oido.svg": {
+      "blob": "07e2c95708b37612694917f2094b370f",
+      "name": "assets/oido.svg",
+      "sha256": "a5152a85372d963e25269f5fd35c415ba11ea4b043a005f3ecea233fff1f36bb",
+      "size": 1298,
       "type": "image/svg+xml"
     },
-    "assets/fechas.svg": {
-      "blob": "0bb844031238032bdc8221cb1d10223c",
-      "name": "assets/fechas.svg",
-      "sha256": "7342e8690a5eb79937c22e47d0f9ff0795947a09273561d667d23cee66a60238",
-      "size": 6592,
+    "assets/olfato.svg": {
+      "blob": "a7d5ecb02f6345dfbeb3edfbe09e305a",
+      "name": "assets/olfato.svg",
+      "sha256": "357956c1ac3f9252c5e02587ca815dfb95c8c4976ee3cca0fec364938ba60781",
+      "size": 1864,
       "type": "image/svg+xml"
     },
-    "assets/logo-septima.svg": {
-      "blob": "96de8e3386936a4a5e8dfec327d46dde",
-      "name": "assets/logo-septima.svg",
-      "sha256": "95fe719a369852a1b4f28f203f504c411e2a2e6bbc780dfcfc734bcea3ced7d5",
-      "size": 21807,
-      "type": "image/svg+xml"
-    },
-    "assets/aplicacionaciones~201.svg": {
-      "blob": "e1ab5152bc88a08bf2d4a505783da0ab",
-      "name": "assets/aplicacionaciones 1.svg",
-      "sha256": "477bb7fd8f514a0140c9681c7178b983723d865f2218bbfc875ec2e0a3d70348",
-      "size": 21234,
+    "assets/tacto.svg": {
+      "blob": "32b28370e988f400dd5c4c8c739450bb",
+      "name": "assets/tacto.svg",
+      "sha256": "df2355de27602ecb344a0937e45cded13fce0d68feb97376b911146de3cbfa33",
+      "size": 1272,
       "type": "image/svg+xml"
     },
     "assets/texturas.svg": {
@@ -111,6 +111,13 @@
       "name": "assets/texturas.svg",
       "sha256": "99668f8c80e55242c731b6355ef1d320a25c918d8aceec64ffb7f364b94a4ad7",
       "size": 6864,
+      "type": "image/svg+xml"
+    },
+    "assets/vista.svg": {
+      "blob": "e0a4cd55ef5aeb552e7ee70bb032ead6",
+      "name": "assets/vista.svg",
+      "sha256": "0eea296eebcfc46242adf264c7191c1bab716b43e770df070207756408ed0e3d",
+      "size": 1782,
       "type": "image/svg+xml"
     }
   },
@@ -128,7 +135,7 @@
   "lastChange": {
     "at": "2026-12-02T17:18:00Z",
     "by": "Diegu",
-    "note": "Actualiza 5 íconos y 5 logos con los SVG v1; agrega claim, fechas y logo séptima",
+    "note": "Nuevo claim «Aquí, las emociones se sienten» en claim.svg, DateBlock, tokens y README",
     "via": "chat"
   },
   "layout": "files",

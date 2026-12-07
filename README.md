@@ -1,10 +1,10 @@
 # 7ma Expo Feria Mushuc Runa 2027
 
-Marca y sistema de diseño de la **7ma Expo Feria Mushuc Runa 2027**: concepto «Los sentidos», Big Idea «Siete razones para volver», slogan «Emoción Garantizada». Del 05 al 09 de febrero de 2027, en el Complejo Intercultural y Deportivo Mushuc Runa (Panamericana Sur Km 12, vía Ambato – Riobamba).
+Marca y sistema de diseño de la **7ma Expo Feria Mushuc Runa 2027**: concepto «Los sentidos», Big Idea «Siete razones para volver», claim «Aquí, las emociones se sienten». Del 05 al 09 de febrero de 2027, en el Complejo Intercultural y Deportivo Mushuc Runa (Panamericana Sur Km 12, vía Ambato – Riobamba).
 
 ## Estructura
 
-- `assets/logos/`: logos de la marca paraguas (séptima, turquesa andino, terracota, crema, amarillo, aqua splash), `claim.svg` («emoción garantizada») y `fechas.svg` («05 ✦ AL 09 FEB»). Los textos de claim, fechas y logo terracota están convertidos a trazos: no necesitan fuentes.
+- `assets/logos/`: logos de la marca paraguas (séptima, turquesa andino, terracota, crema, amarillo, aqua splash), `claim.svg` («Aquí, las emociones se sienten») y `fechas.svg` («05 ✦ AL 09 FEB»). Los textos de claim, fechas y logo terracota están convertidos a trazos: no necesitan fuentes.
 - `assets/iconos-sentidos/`: íconos de Oído, Olfato, Gusto, Tacto y Vista. Faltan Memoria y Experiencia.
 - `design-system/`: sistema de diseño completo.
   - `README.md`: guía de marca (arquitectura de 3 niveles, regla 60/30/10, tipografía, espaciado, accesibilidad).

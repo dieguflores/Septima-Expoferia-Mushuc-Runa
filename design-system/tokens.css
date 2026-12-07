@@ -9,7 +9,7 @@
   --naranja-vibrante: #ff6300; /* 10 % acento. Llamadas a la acción (botón primario), energía y la montaña de Carnavales. Texto sobre naranja: `tinta` (6.0:1); crema (2.4:1) y blanco (3.0:1) no pasan. */
   --terracota: #99260f; /* Institucional de la marca paraguas. Exclusivo del sello dentado de la 7ma Expo Feria Mushuc Runa y de los encabezados curvos sobre fotografía. No lo uses como color de interfaz. Texto crema encima: 6.4:1; amarillo: 5.5:1. */
   --tinta: #14181c; /* Neutro de texto, tomado del color de las sombras (rgb 20 24 28). Texto principal sobre `crema-arena`, `celeste-suave`, `amarillo-calido`, `naranja-vibrante` y `turquesa-andino` (4.9:1). No es de la paleta 60/30/10: no lo uses como fondo de bloque. */
-  --blanco: #ffffff; /* Fondo de los íconos de los sentidos: sus SVG traen un fondo blanco propio, así que el recuadro que los aloja es blanco. No es de la paleta 60/30/10. */
+  --blanco: #ffffff; /* Neutro auxiliar fuera de la paleta 60/30/10. Ya no aloja los íconos de los sentidos (los SVG nuevos son transparentes y van sobre celeste-suave). */
   --shadow-none: none; /* Superficies planas: bloques de color, cintillos y texturas. */
   --shadow-sm: 0 2px 6px rgba(20,24,28,0.14); /* Elementos en reposo: botones y chips. */
   --shadow-md: 0 8px 20px rgba(20,24,28,0.22); /* Tarjetas y botones en hover. */
@@ -31,7 +31,7 @@
   --text-display-xl: 700 72px/68px var(--font-display); /* Fecha 05 AL 09 FEB y nombre de la feria en piezas principales. Interlineado compacto. */
   --text-display-lg: 700 48px/46px var(--font-display); /* Títulos de sección y nombres de evento grandes. */
   --text-display-md: 700 32px/34px var(--font-display); /* Nombre de artista, sentido y slogan en tarjetas. */
-  --text-display-sm: 700 24px/26px var(--font-display); /* Slogan «emoción garantizada» y títulos de módulo. */
+  --text-display-sm: 700 24px/26px var(--font-display); /* Claim «Aquí, las emociones se sienten» y títulos de módulo. */
   --text-body: 400 16px/24px var(--font-sans); /* Cuerpo de texto, descripciones y listados. */
   --text-body-sm: 400 14px/20px var(--font-sans); /* Notas, horarios secundarios y pies de tarjeta. */
   --text-data: 700 18px/24px var(--font-sans); /* Datos operativos: hora, precio, localidad, web oficial. */

@@ -29,7 +29,7 @@
 .mr-date--crema { background: var(--crema-arena); color: var(--morado-festivo); }
 .mr-date--crema .mr-date__star, .mr-date--crema .mr-date__spark { color: var(--naranja-vibrante); }
 .mr-date__range { display: flex; align-items: center; gap: var(--space-md); font-size: 72px; line-height: 68px; white-space: nowrap; }
-.mr-date__slogan { display: flex; align-items: center; gap: var(--space-sm); font-size: 24px; line-height: 26px; text-transform: lowercase; }
+.mr-date__slogan { display: flex; align-items: center; gap: var(--space-sm); font-size: 24px; line-height: 26px; }
 
 /* LocationBand */
 .mr-band {

@@ -17,7 +17,7 @@ export interface DateBlockProps {
   to?: string;
   /** Mes en mayúsculas. Por defecto "FEB". */
   month?: string;
-  /** Slogan en minúsculas; "" lo oculta. Por defecto "emoción garantizada". */
+  /** Claim de la feria, tal como se escribe; "" lo oculta. Por defecto "Aquí, las emociones se sienten". */
   slogan?: string;
   /** turquesa (marca), morado (alto contraste) o crema. Por defecto turquesa. */
   tone?: 'turquesa' | 'morado' | 'crema';

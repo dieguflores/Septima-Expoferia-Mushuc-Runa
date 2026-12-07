@@ -50,7 +50,7 @@
     var from = props.from || '05';
     var to = props.to || '09';
     var month = props.month || 'FEB';
-    var slogan = props.slogan === undefined ? 'emoción garantizada' : props.slogan;
+    var slogan = props.slogan === undefined ? 'Aquí, las emociones se sienten' : props.slogan;
     return h(
       'div',
       { className: cx('mr-date', 'mr-date--' + tone, props.className) },

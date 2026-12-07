@@ -1,4 +1,4 @@
-Sistema de diseño de la **7ma Expo Feria Mushuc Runa 2027**: concepto **«Los sentidos»**, Big Idea **«Siete razones para volver»**, slogan **«Emoción Garantizada»**. Del 05 al 09 de febrero de 2027, en el Complejo Intercultural y Deportivo Mushuc Runa (Panamericana Sur Km 12, vía Ambato – Riobamba). Webs oficiales de venta: `www.mushucticket.com` y `ticketstr365.com`.
+Sistema de diseño de la **7ma Expo Feria Mushuc Runa 2027**: concepto **«Los sentidos»**, Big Idea **«Siete razones para volver»**, claim **«Aquí, las emociones se sienten»**. Del 05 al 09 de febrero de 2027, en el Complejo Intercultural y Deportivo Mushuc Runa (Panamericana Sur Km 12, vía Ambato – Riobamba). Webs oficiales de venta: `www.mushucticket.com` y `ticketstr365.com`.
 
 ## Arquitectura de marca (3 niveles)
 
@@ -9,13 +9,13 @@ Sistema de diseño de la **7ma Expo Feria Mushuc Runa 2027**: concepto **«Los s
 | 3 · Submarca | **Carnaval Fest** | Shows y activaciones del Megaescenario. |
 
 - Los logotipos de Carnavales Mushuc Runa y de Carnaval Fest son de uso exclusivo de sus propios eventos; no los uses para piezas generales de la feria.
-- Logotipos en `assets/`: `logo septima` (sello principal), `logo turquesa andino`, `logo terracota`, `logo crema`, `logo amarillo` y `logo aqua splash` (marca paraguas, una variante por fondo); `logo carnavales mushuc runa`; `logo carnaval fest`. Elige la variante según el fondo y deja `space-xl` libre alrededor. Ver la tarjeta LogoSet. Piezas sueltas de marca: `claim` («emoción garantizada») y `fechas` («05 ✦ AL 09 FEB»), con el texto convertido a trazos.
+- Logotipos en `assets/`: `logo septima` (sello principal), `logo turquesa andino`, `logo terracota`, `logo crema`, `logo amarillo` y `logo aqua splash` (marca paraguas, una variante por fondo); `logo carnavales mushuc runa`; `logo carnaval fest`. Elige la variante según el fondo y deja `space-xl` libre alrededor. Ver la tarjeta LogoSet. Piezas sueltas de marca: `claim` («Aquí, las emociones se sienten») y `fechas` («05 ✦ AL 09 FEB»), con el texto convertido a trazos.
 - `terracota` es exclusivo del sello dentado de la marca paraguas y de los encabezados curvos sobre fotografía. No lo uses como color de interfaz.
 
 ## Content fundamentals
 
 - Tono festivo, cercano y directo: frases cortas en segunda persona, con el sentido como protagonista. Ejemplos de la marca: «Aquí, late la música», «Despierta tus sentidos», «Siente la emoción», «Aquí, brillan las emociones».
-- El slogan siempre se escribe en minúsculas: «emoción garantizada». La fecha siempre como `05 ✦ AL 09 FEB`, con la estrella de 8 puntas entre el día de inicio y «AL».
+- El claim se escribe tal cual, con mayúscula inicial y coma: «Aquí, las emociones se sienten». Sus colores son morado y estrella amarilla: úsalo sobre crema o celeste, no sobre turquesa ni morado. La fecha siempre como `05 ✦ AL 09 FEB`, con la estrella de 8 puntas entre el día de inicio y «AL».
 - Etiquetas operativas en mayúsculas (`MEGAESCENARIO`, `AUSPICIANTES`, `ARENA`, `GENERAL`).
 - «Siete razones para volver» se cuenta con los siete sentidos, en este orden: Oído, Olfato, Gusto, Memoria, Tacto, Experiencia, Vista.
 
@@ -115,11 +115,11 @@ Fonts: `tokens.css` loads each font from its file, by path.
 
 **Icons and assets**
 
-- `api/assets/Other.md` — 2 files by asset id, 2 by path. (1.0k)
+- `api/assets/Other.md` — 15 files by asset id, 2 by path. (1.9k)
 
 **Components** (`api/components/<Comp>.md`, 7; 1 of them showcase pages)
 
 - **Acciones**: `Button` — Botones de llamada a la acción de la feria: el primario (naranja-vibrante) para la acción que más importa de la pantalla, el secundario (turquesa-andino) para…
-- **Marca**: `DateBlock` — Bloque de fecha de la feria: «05 ✦ AL 09 FEB» en Hilmar, con la estrella andina de 8 puntas como separador, y debajo el slogan «emoción garantizada» precedido… · `LocationBand` — Cintillo inferior de ubicación: franja turquesa-andino de borde a borde, texto crema-arena en mayúsculas y una estrella amarillo-calido a cada lado · `LogoSet` (showcase page) — Variantes del logotipo de la marca paraguas y los logotipos de sus dos submarcas, cada uno sobre el fondo en que se usa
+- **Marca**: `DateBlock` — Bloque de fecha de la feria: «05 ✦ AL 09 FEB» en Hilmar, con la estrella andina de 8 puntas como separador, y debajo el claim «Aquí, las emociones se sienten» precedido… · `LocationBand` — Cintillo inferior de ubicación: franja turquesa-andino de borde a borde, texto crema-arena en mayúsculas y una estrella amarillo-calido a cada lado · `LogoSet` (showcase page) — Variantes del logotipo de la marca paraguas y los logotipos de sus dos submarcas, cada uno sobre el fondo en que se usa
 - **Sentidos**: `SenseCard` — Tarjeta de uno de los siete sentidos de la feria («Siete razones para volver»): número, ícono, nombre en Hilmar y frase corta
 - **Tarjetas**: `EventCard` — Tarjeta para un artista, un evento o una localidad de la feria: medio visual, tipo, título en Hilmar, subtítulo, líneas de metadatos, etiqueta de localidad y p… · `SponsorStrip` — Franja de auspiciantes sobre crema-arena: etiqueta «AUSPICIANTES» en morado-festivo y una fila de logotipos
